@@ -1,59 +1,45 @@
 <?php
-// Tetapkan harga seunit
-$harga_seunit = 2500;
+$harga = 2500;
 
-// Tangkap data dari borang
-$nama     = $_POST['nama'];
-$email    = $_POST['email'];
-$telefon  = $_POST['telefon'];
+$nama = $_POST['nama'];
+$email = $_POST['email'];
+$telefon = $_POST['telefon'];
 $kategori = $_POST['kategori'];
-$slot     = $_POST['slot'];
+$slot = $_POST['slot'];
 
-// Kira jumlah yuran
-$jumlah = $harga_seunit * $slot;
+$jumlah = $harga * $slot;
 ?>
 
 <!DOCTYPE html>
 <html lang="ms">
 <head>
-    <meta charset="UTF-8">
-    <title>Pengesahan Pendaftaran</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #eef2f3;
-        }
-        .box {
-            width: 60%;
-            margin: 50px auto;
-            background: white;
-            padding: 20px;
-        }
-        h2 {
-            color: #333;
-        }
-        p {
-            margin: 8px 0;
-        }
-    </style>
+<meta charset="UTF-8">
+<title>Pengesahan</title>
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<div class="box">
-    <h2>Pengesahan Pendaftaran Ceramah</h2>
+<div class="confirm-box">
 
-    <p><strong>Nama Penuh:</strong> <?php echo $nama; ?></p>
-    <p><strong>Email:</strong> <?php echo $email; ?></p>
-    <p><strong>No Telefon:</strong> <?php echo $telefon; ?></p>
-    <p><strong>Kategori Peserta:</strong> <?php echo $kategori; ?></p>
-    <p><strong>Bilangan Slot:</strong> <?php echo $slot; ?></p>
+<h2>Pengesahan Pendaftaran</h2>
 
-    <hr>
+<img src="images/penceramah.jpg">
 
-    <p><strong>Harga Seunit:</strong> RM <?php echo $harga_seunit; ?></p>
-    <p><strong>Jumlah Yuran:</strong> RM <?php echo $jumlah; ?></p>
+<p><strong>Ceramah:</strong> Web 3.0 & Teknologi Terkini</p>
+<p><strong>Tarikh:</strong> 28 Julai 2026</p>
+<p><strong>Lokasi:</strong> Dewan Seri</p>
 
-    <p><em>Terima kasih kerana mendaftar.</em></p>
+<hr>
+
+<p>Nama: <?php echo $nama; ?></p>
+<p>Email: <?php echo $email; ?></p>
+<p>Telefon: <?php echo $telefon; ?></p>
+<p>Kategori: <?php echo $kategori; ?></p>
+<p>Slot: <?php echo $slot; ?></p>
+
+<h3>Jumlah Bayaran: RM <?php echo $jumlah; ?></h3>
+
 </div>
 
 </body>

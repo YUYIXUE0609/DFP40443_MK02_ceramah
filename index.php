@@ -2,96 +2,99 @@
 <html lang="ms">
 <head>
 <meta charset="UTF-8">
-<title>Ceramah Kemahiran Digital</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ceramah Berbayar</title>
 
 <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
 <div class="container">
 
+<section class="komponen">
 <h1>Ceramah Kemahiran Digital</h1>
+</section>
 
-<img src="images/penceramah.jpg" alt="Penceramah">
+<section class="komponen">
+<h2>Penceramah</h2>
+<img src="images/penceramah.jpg">
+<p><strong>Nama:</strong> AZRAN BIN ABDUL RAZAK</p>
+<p><strong>Jawatan:</strong> Pensyarah Kanan</p>
+<p><strong>Kepakaran:</strong> Web Development & Cyber Security</p>
+</section>
 
-<p><strong>Penceramah:</strong> En. Ahmad Ali</p>
-<p><strong>Kepakaran:</strong> Teknologi Maklumat</p>
+<section class="komponen">
+<h2>Sinopsis</h2>
+<p>
+Ceramah ini memberi pendedahan tentang teknologi web terkini,
+pembangunan laman profesional dan trend digital masa depan
+untuk meningkatkan kemahiran peserta.
+</p>
+</section>
 
-<p><strong>Tarikh:</strong> 20 Mei 2026</p>
+<section class="komponen">
+<h2>Logistik</h2>
+<p><strong>Tarikh:</strong> 28 Julai 2026</p>
 <p><strong>Masa:</strong> 9.00 pagi – 4.00 petang</p>
-<p><strong>Lokasi:</strong> Dewan PTSS</p>
+<p><strong>Lokasi:</strong> Dewan Seri</p>
+</section>
 
-<p><strong>Yuran:</strong> RM2500 setiap slot</p>
+<section class="komponen">
+<h2>Yuran</h2>
+<p>RM 2,500 setiap slot</p>
+</section>
 
-<hr>
+<section class="komponen">
+<h2>Hubungan</h2>
+<p>Email: ceramah.projek@ptss.my</p>
+<p>Telefon: 07-1234567</p>
+</section>
 
-<h2>Borang Pendaftaran</h2>
+<section class="borang-seksyen">
+<h2>Daftar Sekarang</h2>
 
-<form id="borang">
+<form method="POST" action="pengesahan.php">
 
+<div class="kumpulan-borang">
 <label>Nama Penuh</label>
-<input type="text" id="nama" required>
-
-<label>Email</label>
-<input type="email" id="email" required>
-
-<label>No Telefon</label>
-<input type="text" id="telefon" required>
-
-<label>Kategori Peserta</label>
-<select id="kategori" required>
-    <option value="">Pilih</option>
-    <option>Pelajar</option>
-    <option>Pensyarah</option>
-    <option>Orang Awam</option>
-    <option>Korporat</option>
-</select>
-
-<label>Bilangan Slot</label>
-<input type="number" id="slot" min="1" required>
-
-<label>
-<input type="checkbox" id="terma" required>
-Setuju terma & syarat
-</label>
-
-<button type="submit">Hantar</button>
-</form>
-
-<div id="paparan" class="result-card"></div>
-
+<input type="text" name="nama" required>
 </div>
 
-<script>
-document.getElementById("borang").addEventListener("submit", function(e){
-    e.preventDefault();
+<div class="kumpulan-borang">
+<label>Email</label>
+<input type="email" name="email" required>
+</div>
 
-    let nama = namaInput = document.getElementById("nama").value;
-    let email = document.getElementById("email").value;
-    let telefon = document.getElementById("telefon").value;
-    let kategori = document.getElementById("kategori").value;
-    let slot = document.getElementById("slot").value;
+<div class="kumpulan-borang">
+<label>No Telefon</label>
+<input type="text" name="telefon" required>
+</div>
 
-    let harga = 2500;
-    let jumlah = harga * slot;
+<div class="kumpulan-borang">
+<label>Kategori Peserta</label>
+<select name="kategori" required>
+<option value="">Pilih</option>
+<option>Pelajar</option>
+<option>Pensyarah</option>
+<option>Orang Awam</option>
+<option>Korporat</option>
+</select>
+</div>
 
-    document.getElementById("paparan").innerHTML = `
-        <h3>Pengesahan Pendaftaran</h3>
-        <p><strong>Ceramah:</strong> Kemahiran Digital</p>
-        <p><strong>Tarikh:</strong> 20 Mei 2026</p>
-        <p><strong>Lokasi:</strong> Dewan PTSS</p>
-        <hr>
-        <p>Nama: ${nama}</p>
-        <p>Email: ${email}</p>
-        <p>Telefon: ${telefon}</p>
-        <p>Kategori: ${kategori}</p>
-        <p>Slot: ${slot}</p>
-        <p><strong>Jumlah Bayaran: RM ${jumlah}</strong></p>
-    `;
-});
-</script>
+<div class="kumpulan-borang">
+<label>Bilangan Slot</label>
+<input type="number" name="slot" min="1" required>
+</div>
 
+<div class="kumpulan-borang">
+<input type="checkbox" required> Setuju terma & syarat
+</div>
+
+<button type="submit">Hantar Pendaftaran</button>
+
+</form>
+</section>
+
+</div>
 </body>
 </html>
-
