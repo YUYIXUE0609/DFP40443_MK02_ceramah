@@ -29,7 +29,7 @@ $jumlah = $harga * $slot;
 </div>
 
 <div class="card">
-<img src="images/penceramah.jpg">
+<img src="penceramah.jpg">
 <p><strong>Ceramah:</strong> Web 3.0 & Teknologi Terkini</p>
 <p><strong>Tarikh:</strong> 28 Julai 2026</p>
 <p><strong>Lokasi:</strong> Dewan Seri</p>

@@ -19,7 +19,7 @@
 
 <div class="card">
 <h2>Penceramah</h2>
-<img src="images/penceramah.jpg">
+<img src="penceramah.jpg">
 <p><strong>Nama:</strong> AZRAN BIN ABDUL RAZAK</p>
 <p><strong>Jawatan: </strong>Pensyarah</p>
 <p><strong>Kepakaran:</strong> Web Development & Cyber Security</p>
