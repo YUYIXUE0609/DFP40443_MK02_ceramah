@@ -1,5 +1,5 @@
 body {
-    background: #f4f6f9;
+    background: #d6e4fd;
     font-family: 'Segoe UI', sans-serif;
 }
 
@@ -17,6 +17,7 @@ body {
     padding: 20px;
     border-radius: 10px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    border: 1px solid #eee;
 }
 
 .title-card {

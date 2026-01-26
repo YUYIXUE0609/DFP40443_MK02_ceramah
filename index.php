@@ -20,7 +20,7 @@
 <div class="card">
 <h2>Penceramah</h2>
 <img src="images/penceramah.jpg">
-<p><strong>Nama:</strong> Sabri bin Saep</p>
+<p><strong>Nama:</strong> AZRAN BIN ABDUL RAZAK</p>
 <p><strong>Jawatan: </strong>Pensyarah</p>
 <p><strong>Kepakaran:</strong> Web Development & Cyber Security</p>
 </div>
@@ -28,8 +28,10 @@
 <div class="card">
 <h2>Sinopsis</h2>
 <p>
-Ceramah ini membincangkan teknologi Web 3.0, AI dan pembangunan laman web moden
-untuk membantu peserta membina sistem profesional dan berdaya saing.
+Ceramah ini bertujuan memberi pendedahan kepada peserta tentang asas dan teknik
+pembangunan laman web secara profesional. Peserta akan mempelajari konsep reka bentuk,
+pengurusan sistem web dan aspek keselamatan untuk menghasilkan laman web yang berkualiti
+serta mesra pengguna.
 </p>
 </div>
 
