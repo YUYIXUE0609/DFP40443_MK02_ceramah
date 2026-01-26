@@ -9,69 +9,63 @@
 </head>
 
 <body>
+
 <div class="container">
 
-<section class="komponen">
-<h1>Ceramah Kemahiran Digital</h1>
-</section>
+<div class="card title-card">
+<h1>Web & Teknologi Terkini</h1>
+<p>Bina Laman Web Canggih untuk Era Digital</p>
+</div>
 
-<section class="komponen">
+<div class="card">
 <h2>Penceramah</h2>
 <img src="images/penceramah.jpg">
-<p><strong>Nama:</strong> AZRAN BIN ABDUL RAZAK</p>
-<p><strong>Jawatan:</strong> Pensyarah</p>
+<p><strong>Nama:</strong> Sabri bin Saep</p>
+<p><strong>Jawatan: </strong>Pensyarah</p>
 <p><strong>Kepakaran:</strong> Web Development & Cyber Security</p>
-</section>
+</div>
 
-<section class="komponen">
+<div class="card">
 <h2>Sinopsis</h2>
 <p>
-Ceramah ini memberi pendedahan tentang teknologi web terkini,
-pembangunan laman profesional dan trend digital masa depan
-untuk meningkatkan kemahiran peserta.
+Ceramah ini membincangkan teknologi Web 3.0, AI dan pembangunan laman web moden
+untuk membantu peserta membina sistem profesional dan berdaya saing.
 </p>
-</section>
+</div>
 
-<section class="komponen">
+<div class="card">
 <h2>Logistik</h2>
 <p><strong>Tarikh:</strong> 28 Julai 2026</p>
 <p><strong>Masa:</strong> 9.00 pagi – 4.00 petang</p>
 <p><strong>Lokasi:</strong> Dewan Seri</p>
-</section>
+</div>
 
-<section class="komponen">
+<div class="card">
 <h2>Yuran</h2>
-<p>RM 2,500 setiap slot</p>
-</section>
+<p>RM 2,500.00 setiap slot</p>
+</div>
 
-<section class="komponen">
+<div class="card">
 <h2>Hubungan</h2>
 <p>Email: ceramah.projek@ptss.my</p>
-<p>Telefon: 07-1234567</p>
-</section>
+<p>Telefon: +607-1234567</p>
+</div>
 
-<section class="borang-seksyen">
+<div class="card form-card">
 <h2>Daftar Sekarang</h2>
 
 <form method="POST" action="pengesahan.php">
 
-<div class="kumpulan-borang">
 <label>Nama Penuh</label>
 <input type="text" name="nama" required>
-</div>
 
-<div class="kumpulan-borang">
 <label>Email</label>
 <input type="email" name="email" required>
-</div>
 
-<div class="kumpulan-borang">
 <label>No Telefon</label>
 <input type="text" name="telefon" required>
-</div>
 
-<div class="kumpulan-borang">
-<label>Kategori Peserta</label>
+<label>Kategori</label>
 <select name="kategori" required>
 <option value="">Pilih</option>
 <option>Pelajar</option>
@@ -79,22 +73,20 @@ untuk meningkatkan kemahiran peserta.
 <option>Orang Awam</option>
 <option>Korporat</option>
 </select>
-</div>
 
-<div class="kumpulan-borang">
 <label>Bilangan Slot</label>
 <input type="number" name="slot" min="1" required>
-</div>
 
-<div class="kumpulan-borang">
-<input type="checkbox" required> Setuju terma & syarat
-</div>
+<label>
+<input type="checkbox" required> Setuju Terma & Syarat
+</label>
 
-<button type="submit">Hantar Pendaftaran</button>
+<button type="submit">Hantar</button>
 
 </form>
-</section>
+</div>
 
 </div>
+
 </body>
 </html>

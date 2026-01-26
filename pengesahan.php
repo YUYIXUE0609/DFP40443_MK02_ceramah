@@ -14,31 +14,35 @@ $jumlah = $harga * $slot;
 <html lang="ms">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pengesahan</title>
+
 <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<div class="confirm-box">
+<div class="container">
 
+<div class="card title-card">
 <h2>Pengesahan Pendaftaran</h2>
+</div>
 
+<div class="card">
 <img src="images/penceramah.jpg">
-
 <p><strong>Ceramah:</strong> Web 3.0 & Teknologi Terkini</p>
 <p><strong>Tarikh:</strong> 28 Julai 2026</p>
 <p><strong>Lokasi:</strong> Dewan Seri</p>
+</div>
 
-<hr>
-
-<p>Nama: <?php echo $nama; ?></p>
-<p>Email: <?php echo $email; ?></p>
-<p>Telefon: <?php echo $telefon; ?></p>
-<p>Kategori: <?php echo $kategori; ?></p>
-<p>Slot: <?php echo $slot; ?></p>
-
-<h3>Jumlah Bayaran: RM <?php echo $jumlah; ?></h3>
+<div class="card">
+<p>Nama: <?= $nama ?></p>
+<p>Email: <?= $email ?></p>
+<p>Telefon: <?= $telefon ?></p>
+<p>Kategori: <?= $kategori ?></p>
+<p>Slot: <?= $slot ?></p>
+<p><strong>Jumlah: RM <?= number_format($jumlah,2) ?></strong></p>
+</div>
 
 </div>
 
