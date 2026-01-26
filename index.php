@@ -1,112 +1,97 @@
 <!DOCTYPE html>
 <html lang="ms">
 <head>
-    <meta charset="UTF-8">
-    <title>Ceramah Profesional</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f4f4f4;
-            margin: 0;
-            padding: 0;
-        }
-        .container {
-            width: 80%;
-            margin: auto;
-            background: white;
-            padding: 20px;
-        }
-        h1, h2 {
-            color: #333;
-        }
-        label {
-            display: block;
-            margin-top: 10px;
-        }
-        input, select {
-            width: 100%;
-            padding: 8px;
-            margin-top: 5px;
-        }
-        button {
-            margin-top: 15px;
-            padding: 10px;
-            background: #007BFF;
-            color: white;
-            border: none;
-        }
-    </style>
+<meta charset="UTF-8">
+<title>Ceramah Kemahiran Digital</title>
+
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <div class="container">
 
-    <!-- FASA 1: MAKLUMAT CERAMAH -->
-    <h1>Ceramah Pembangunan Profesional</h1>
+<h1>Ceramah Kemahiran Digital</h1>
 
-    <h2>Penceramah</h2>
-    <p><strong>Nama:</strong> Dr. Ahmad Bin Ali</p>
-    <p><strong>Kepakaran:</strong> Teknologi Maklumat & Pembangunan Sistem</p>
+<img src="images/penceramah.jpg" alt="Penceramah">
 
-    <h2>Sinopsis</h2>
-    <p>
-        Ceramah ini memberi pendedahan kepada peserta mengenai kemahiran
-        profesional dalam bidang teknologi maklumat serta peluang kerjaya.
-    </p>
+<p><strong>Penceramah:</strong> En. Ahmad Ali</p>
+<p><strong>Kepakaran:</strong> Teknologi Maklumat</p>
 
-    <h2>Logistik</h2>
-    <p><strong>Tarikh:</strong> 15 Mei 2026</p>
-    <p><strong>Masa:</strong> 9.00 pagi – 4.00 petang</p>
-    <p><strong>Lokasi:</strong> Dewan Utama PTSS</p>
+<p><strong>Tarikh:</strong> 20 Mei 2026</p>
+<p><strong>Masa:</strong> 9.00 pagi – 4.00 petang</p>
+<p><strong>Lokasi:</strong> Dewan PTSS</p>
 
-    <h2>Yuran</h2>
-    <p><strong>RM 2500.00</strong> setiap slot</p>
+<p><strong>Yuran:</strong> RM2500 setiap slot</p>
 
-    <h2>Hubungan</h2>
-    <p>Email: ceramah@ptss.edu.my</p>
-    <p>Telefon: 04-1234567</p>
+<hr>
 
-    <hr>
+<h2>Borang Pendaftaran</h2>
 
-    <!-- FASA 2: BORANG TEMPAHAN -->
-    <h2>Borang Pendaftaran</h2>
+<form id="borang">
 
-    <form action="pengesahan.php" method="POST" enctype="multipart/form-data">
+<label>Nama Penuh</label>
+<input type="text" id="nama" required>
 
-        <label>Nama Penuh</label>
-        <input type="text" name="nama" required>
+<label>Email</label>
+<input type="email" id="email" required>
 
-        <label>Alamat E-mel</label>
-        <input type="email" name="email" required>
+<label>No Telefon</label>
+<input type="text" id="telefon" required>
 
-        <label>Nombor Telefon</label>
-        <input type="text" name="telefon" required>
+<label>Kategori Peserta</label>
+<select id="kategori" required>
+    <option value="">Pilih</option>
+    <option>Pelajar</option>
+    <option>Pensyarah</option>
+    <option>Orang Awam</option>
+    <option>Korporat</option>
+</select>
 
-        <label>Kategori Peserta</label>
-        <select name="kategori" required>
-            <option value="">-- Pilih --</option>
-            <option value="Pelajar">Pelajar</option>
-            <option value="Pensyarah">Pensyarah</option>
-            <option value="Orang Awam">Orang Awam</option>
-            <option value="Korporat">Korporat</option>
-        </select>
+<label>Bilangan Slot</label>
+<input type="number" id="slot" min="1" required>
 
-        <label>Bilangan Slot</label>
-        <input type="number" name="slot" min="1" required>
+<label>
+<input type="checkbox" id="terma" required>
+Setuju terma & syarat
+</label>
 
-        <label>Bukti Pembayaran</label>
-        <input type="file" name="resit" required>
+<button type="submit">Hantar</button>
+</form>
 
-        <label>
-            <input type="checkbox" name="terma" required>
-            Saya bersetuju dengan terma dan syarat
-        </label>
-
-        <button type="submit">Hantar</button>
-
-    </form>
+<div id="paparan" class="result-card"></div>
 
 </div>
 
+<script>
+document.getElementById("borang").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    let nama = namaInput = document.getElementById("nama").value;
+    let email = document.getElementById("email").value;
+    let telefon = document.getElementById("telefon").value;
+    let kategori = document.getElementById("kategori").value;
+    let slot = document.getElementById("slot").value;
+
+    let harga = 2500;
+    let jumlah = harga * slot;
+
+    document.getElementById("paparan").innerHTML = `
+        <h3>Pengesahan Pendaftaran</h3>
+        <p><strong>Ceramah:</strong> Kemahiran Digital</p>
+        <p><strong>Tarikh:</strong> 20 Mei 2026</p>
+        <p><strong>Lokasi:</strong> Dewan PTSS</p>
+        <hr>
+        <p>Nama: ${nama}</p>
+        <p>Email: ${email}</p>
+        <p>Telefon: ${telefon}</p>
+        <p>Kategori: ${kategori}</p>
+        <p>Slot: ${slot}</p>
+        <p><strong>Jumlah Bayaran: RM ${jumlah}</strong></p>
+    `;
+});
+</script>
+
 </body>
 </html>
+
