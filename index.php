@@ -56,7 +56,7 @@ serta mesra pengguna.
 <div class="card form-card">
 <h2>Daftar Sekarang</h2>
 
-<form method="POST" action="pengesahan.php">
+<form method="POST" action="pengesahan.php" enctype="multipart/form-data">
 
 <label>Nama Penuh</label>
 <input type="text" name="nama" required>
@@ -79,13 +79,16 @@ serta mesra pengguna.
 <label>Bilangan Slot</label>
 <input type="number" name="slot" min="1" required>
 
+<label>Bukti Bayaran</label>
+<input type="file" name="resit" required>
+
 <label>
 <input type="checkbox" required> Setuju Terma & Syarat
 </label>
 
 <button type="submit">Hantar</button>
-
 </form>
+
 </div>
 
 </div>

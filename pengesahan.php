@@ -29,19 +29,29 @@ $jumlah = $harga * $slot;
 </div>
 
 <div class="card">
-<img src="penceramah.jpg">
-<p><strong>Ceramah:</strong> Web 3.0 & Teknologi Terkini</p>
-<p><strong>Tarikh:</strong> 28 Julai 2026</p>
-<p><strong>Lokasi:</strong> Dewan Seri</p>
-</div>
 
-<div class="card">
-<p>Nama: <?= $nama ?></p>
-<p>Email: <?= $email ?></p>
-<p>Telefon: <?= $telefon ?></p>
-<p>Kategori: <?= $kategori ?></p>
-<p>Slot: <?= $slot ?></p>
-<p><strong>Jumlah: RM <?= number_format($jumlah,2) ?></strong></p>
+<form>
+
+<label>Nama</label>
+<input type="text" value="<?= $nama ?>" readonly>
+
+<label>Email</label>
+<input type="text" value="<?= $email ?>" readonly>
+
+<label>Telefon</label>
+<input type="text" value="<?= $telefon ?>" readonly>
+
+<label>Kategori</label>
+<input type="text" value="<?= $kategori ?>" readonly>
+
+<label>Bilangan Slot</label>
+<input type="text" value="<?= $slot ?>" readonly>
+
+<label>Jumlah Bayaran (RM)</label>
+<input type="text" value="<?= number_format($jumlah,2) ?>" readonly>
+
+</form>
+
 </div>
 
 </div>
