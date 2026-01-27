@@ -6,8 +6,18 @@ $email = $_POST['email'];
 $telefon = $_POST['telefon'];
 $kategori = $_POST['kategori'];
 $slot = $_POST['slot'];
-
 $jumlah = $harga * $slot;
+
+$resitNama = '';
+if(isset($_FILES['resit']) && $_FILES['resit']['error'] === 0){
+    $uploadDir = 'uploads/';
+    if(!is_dir($uploadDir)){
+        mkdir($uploadDir, 0755, true);
+    }
+    $resitPath = $uploadDir . basename($_FILES['resit']['name']);
+    move_uploaded_file($_FILES['resit']['tmp_name'], $resitPath);
+    $resitNama = $resitPath;
+}
 ?>
 
 <!DOCTYPE html>
@@ -16,45 +26,44 @@ $jumlah = $harga * $slot;
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pengesahan</title>
-
 <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
 <div class="container">
 
+
 <div class="card title-card">
-<h2>Pengesahan Pendaftaran</h2>
+    <h2>Pengesahan Pendaftaran</h2>
+</div>
+
+
+<div class="card">
+<img src="penceramah.jpg" alt="Penceramah">
+<p><strong>Ceramah:</strong> Web & Teknologi Terkini</p>
+<p><strong>Tarikh:</strong> 28 Julai 2026</p>
+<p><strong>Lokasi:</strong> Dewan Seri</p>
 </div>
 
 <div class="card">
-
-<form>
-
-<label>Nama</label>
-<input type="text" value="<?= $nama ?>" readonly>
-
-<label>Email</label>
-<input type="text" value="<?= $email ?>" readonly>
-
-<label>Telefon</label>
-<input type="text" value="<?= $telefon ?>" readonly>
-
-<label>Kategori</label>
-<input type="text" value="<?= $kategori ?>" readonly>
-
-<label>Bilangan Slot</label>
-<input type="text" value="<?= $slot ?>" readonly>
-
-<label>Jumlah Bayaran (RM)</label>
-<input type="text" value="<?= number_format($jumlah,2) ?>" readonly>
-
-</form>
-
+<p><strong>Nama:</strong> <?= htmlspecialchars($nama) ?></p>
+<p><strong>Email:</strong> <?= htmlspecialchars($email) ?></p>
+<p><strong>Telefon:</strong> <?= htmlspecialchars($telefon) ?></p>
+<p><strong>Kategori:</strong> <?= htmlspecialchars($kategori) ?></p>
+<p><strong>Slot:</strong> <?= htmlspecialchars($slot) ?></p>
+<p><strong>Jumlah:</strong> RM <?= number_format($jumlah,2) ?></p>
 </div>
 
+<?php if($resitNama): ?>
+<div class="card">
+<h3>Bukti Bayaran</h3>
+<p>Fail dihantar: <?= basename($resitNama) ?></p>
+<?php if(preg_match('/\.(jpg|jpeg|png|gif)$/i', $resitNama)): ?>
+<img src="<?= $resitNama ?>" alt="Bukti Bayaran" style="max-width: 300px; margin-top: 10px;">
+<?php endif; ?>
 </div>
+<?php endif; ?>
 
+</div>
 </body>
 </html>

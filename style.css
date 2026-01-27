@@ -54,3 +54,80 @@ button {
     border: none;
     border-radius: 6px;
 }
+
+..confirm-header {
+    text-align: center;
+    padding: 20px;
+    background: #e9f5ff;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.confirm-header h2 {
+    color: #0d6efd;
+}
+
+.info-card {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.info-card img {
+    width: 120px;
+    border-radius: 10px;
+}
+
+.output-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.output-form label {
+    font-weight: 600;
+}
+
+.output-form input {
+    background: #f8f9fb;
+    border: 1px solid #ddd;
+}
+
+.total-box {
+    grid-column: 1 / -1;
+    background: #f1f7ff;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.output-text {
+    padding: 10px 0;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 16px;
+    color: #333;
+}
+
+.output-group label {
+    font-weight: 600;
+    display: block;
+    margin-top: 12px;
+    color: #555;
+}
+
+form label {
+    font-weight: 700;
+    color: #0d2a52;
+    letter-spacing: 0.3px;
+}
+
+
+form input[readonly] {
+    background: #f5f7fa;
+    border: 1px solid #ddd;
+    color: #333;
+    font-weight: 500;
+}
+
